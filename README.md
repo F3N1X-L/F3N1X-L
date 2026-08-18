@@ -17,10 +17,7 @@ I combine technical software engineering skills with creative design and media p
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### **Frameworks & Ecosystems**
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Spigot](https://img.shields.io/badge/Minecraft_Spigot-E0A96D?style=for-the-badge&logo=minecraft&logoColor=white)
 
 ### **Media & Content Creation**
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
