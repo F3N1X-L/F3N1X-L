@@ -41,7 +41,7 @@ I combine technical software engineering skills with creative design and media p
 
 ## 📫 Contact
 
-* **YouTube: https://www.youtube.com/@fenixlam
-* **Instagram: https://www.instagram.com/fenix._foto
+* **YouTube:** https://www.youtube.com/@fenixlam
+* **Instagram:** https://www.instagram.com/fenix._foto
 * **Email:** fenixlam@proton.me
 ---
